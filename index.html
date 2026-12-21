@@ -1,0 +1,1499 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>¿Cuánto más vas a esperar? — +INNOVACIONES | Pack de Ejecución</title>
+  <meta name="description" content="Rompe el estancamiento, vence la parálisis de decisión y aprende a dar el primer paso sin volver a postergar. Guía digital + 4 bonos exclusivos incluido acceso vitalicio a MÁSREVOLUCIONARIOS." />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Inter (UI/Body), Space Grotesk (Display Editorial), JetBrains Mono (Metadata) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#060606',
+            charcoal: '#111111',
+            graphite: '#191919',
+            bone: '#F3F1EC',
+            sand: '#D8D3C8',
+            amberBrand: '#F5A623',
+            amberBright: '#FFB830',
+            amberMuted: '#C78214',
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['Space Grotesk', 'Inter', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    :root {
+      --bg-primary: #060606;
+      --bg-surface: #111111;
+      --text-primary: #F3F1EC;
+      --accent-amber: #F5A623;
+      --hairline: rgba(243, 241, 236, 0.14);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      font-family: 'Inter', sans-serif;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Hairline Editorial Borders (OUTFIT style) */
+    .hairline-b {
+      border-bottom: 1px solid var(--hairline);
+    }
+    .hairline-t {
+      border-top: 1px solid var(--hairline);
+    }
+    .hairline-all {
+      border: 1px solid var(--hairline);
+    }
+
+    /* Giant Edge-to-Edge Editorial Title */
+    .hero-mega-title {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(3.1rem, 11.8vw, 11.5rem);
+      line-height: 0.88;
+      letter-spacing: -0.045em;
+      font-weight: 700;
+    }
+
+    .footer-mega-26 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(4.5rem, 14vw, 12rem);
+      line-height: 0.85;
+      letter-spacing: -0.05em;
+      font-weight: 700;
+    }
+
+    /* Smooth Reveal Transitions */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.85s cubic-bezier(0.16, 1, 0.3, 1),
+                  transform 0.85s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Editorial Product Card Hover */
+    .store-card {
+      transition: transform 0.55s cubic-bezier(0.16, 1, 0.3, 1),
+                  border-color 0.4s ease,
+                  box-shadow 0.5s ease;
+    }
+    .store-card:hover {
+      border-color: rgba(245, 166, 35, 0.55);
+      box-shadow: 0 24px 60px -20px rgba(245, 166, 35, 0.14);
+    }
+    .store-card .card-visual {
+      transition: transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .store-card:hover .card-visual {
+      transform: scale(1.045);
+    }
+
+    /* 3D Book Mockup */
+    .book-scene {
+      perspective: 1200px;
+    }
+    .book-3d {
+      transform: rotateY(-16deg) rotateX(4deg);
+      transform-style: preserve-3d;
+      transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+      box-shadow:
+        22px 26px 55px rgba(0, 0, 0, 0.85),
+        -4px 0 18px rgba(245, 166, 35, 0.12);
+    }
+    .book-scene:hover .book-3d {
+      transform: rotateY(-6deg) rotateX(1deg) translateY(-6px);
+    }
+    .book-spine {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 26px;
+      height: 100%;
+      background: linear-gradient(90deg, #1b1b1b, #0c0c0c 60%, #262626);
+      transform: rotateY(-90deg) translateX(-13px);
+      transform-origin: left center;
+    }
+    .book-pages {
+      position: absolute;
+      top: 6px;
+      right: -18px;
+      width: 18px;
+      height: calc(100% - 12px);
+      background: repeating-linear-gradient(
+        90deg,
+        #e5e1d8 0px,
+        #e5e1d8 2px,
+        #c8c3b8 2px,
+        #c8c3b8 3px
+      );
+      transform: rotateY(90deg);
+      transform-origin: left center;
+      border-radius: 0 3px 3px 0;
+    }
+
+    /* Custom Range Slider (Propiedad Digital inspired) */
+    input[type='range'] {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 6px;
+      background: #242424;
+      border-radius: 999px;
+      outline: none;
+    }
+    input[type='range']::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: #F5A623;
+      cursor: pointer;
+      border: 3px solid #060606;
+      box-shadow: 0 0 0 2px rgba(245, 166, 35, 0.45);
+      transition: transform 0.2s ease;
+    }
+    input[type='range']::-webkit-slider-thumb:hover {
+      transform: scale(1.15);
+    }
+
+    /* Drawer & Modal Animations */
+    .drawer-panel {
+      transform: translateX(100%);
+      transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .drawer-panel.open {
+      transform: translateX(0);
+    }
+
+    /* Marquee Ticker */
+    @keyframes marquee {
+      0% { transform: translateX(0%); }
+      100% { transform: translateX(-50%); }
+    }
+    .animate-marquee {
+      display: flex;
+      width: max-content;
+      animation: marquee 28s linear infinite;
+    }
+    .animate-marquee:hover {
+      animation-play-state: paused;
+    }
+
+    /* Accordion smooth transition */
+    .accordion-content {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .accordion-content.open {
+      grid-template-rows: 1fr;
+    }
+    .accordion-inner {
+      overflow: hidden;
+    }
+
+    /* Subtle noise texture overlay */
+    .bg-grain {
+      background-image: radial-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 0);
+      background-size: 24px 24px;
+    }
+  </style>
+</head>
+<body class="bg-obsidian text-bone selection:bg-amberBrand selection:text-obsidian">
+
+  <!-- =========================================================
+       STICKY EDITORIAL NAVIGATION (OUTFIT INSPIRED)
+  ========================================================== -->
+  <header class="fixed top-0 left-0 right-0 z-40 bg-obsidian/85 backdrop-blur-md hairline-b">
+    <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 h-16 flex items-center justify-between">
+      <!-- Brand Mark -->
+      <a href="#inicio" class="flex items-center gap-2.5 group">
+        <span class="inline-flex items-center justify-center w-7 h-7 rounded-md bg-amberBrand text-obsidian font-display font-bold text-lg leading-none transition-transform duration-300 group-hover:rotate-90">+</span>
+        <span class="font-display font-bold tracking-tight text-sm sm:text-base uppercase text-bone">
+          INNOVACIONES
+        </span>
+      </a>
+
+      <!-- Center Nav Links -->
+      <nav class="hidden md:flex items-center gap-8 text-xs font-mono uppercase tracking-widest text-bone/70">
+        <a href="#coleccion" class="hover:text-amberBrand transition-colors">El Pack</a>
+        <a href="#costo" class="hover:text-amberBrand transition-colors">El Costo</a>
+        <a href="#capitulos" class="hover:text-amberBrand transition-colors">9 Capítulos</a>
+        <a href="#bono-mr" class="hover:text-amberBrand transition-colors">Bono MR</a>
+        <a href="#oferta" class="hover:text-amberBrand transition-colors">Acceso</a>
+      </nav>
+
+      <!-- Right Actions: Currency Switcher + Bag Button + Palette Dots (OUTFIT signature) -->
+      <div class="flex items-center gap-3 sm:gap-5">
+        <!-- Currency Switcher -->
+        <div class="flex items-center bg-charcoal hairline-all rounded-full p-0.5 text-[11px] font-mono">
+          <button id="btn-usd" onclick="setCurrency('USD')" class="px-2.5 py-1 rounded-full bg-amberBrand text-obsidian font-semibold transition-all">USD</button>
+          <button id="btn-mxn" onclick="setCurrency('MXN')" class="px-2.5 py-1 rounded-full text-bone/70 hover:text-bone transition-all">MXN</button>
+        </div>
+
+        <!-- Bag Button -->
+        <button onclick="openBag()" class="flex items-center gap-2 text-xs font-mono uppercase tracking-wider px-3.5 py-2 rounded-full bg-bone text-obsidian font-semibold hover:bg-amberBrand transition-colors">
+          <span>Bolsa</span>
+          <span id="nav-bag-count" class="inline-flex items-center justify-center w-5 h-5 rounded-full bg-obsidian text-bone text-[10px]">1</span>
+        </button>
+
+        <!-- OUTFIT-inspired color dots (Black, Amber, Bone) -->
+        <div class="hidden sm:flex items-center gap-1.5 pl-1" title="Identidad Visual: Obsidiana • Ámbar • Hueso">
+          <span class="w-2.5 h-2.5 rounded-full bg-amberBrand"></span>
+          <span class="w-2.5 h-2.5 rounded-full bg-bone"></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- =========================================================
+       HERO SECTION — MONUMENTAL EDITORIAL TYPOGRAPHY (OUTFIT)
+  ========================================================== -->
+  <section id="inicio" class="pt-20 sm:pt-24 pb-12 sm:pb-20 px-4 sm:px-6 lg:px-10 max-w-[1440px] mx-auto">
+    <!-- Giant Edge-to-Edge Title -->
+    <div class="pt-4 sm:pt-6 pb-5 sm:pb-8 hairline-b reveal">
+      <div class="flex items-end justify-between gap-4">
+        <h1 class="hero-mega-title uppercase text-bone select-none">
+          ¿CUÁNTO <span class="text-amberBrand">MÁS</span>?
+        </h1>
+        <span class="hidden sm:inline-block font-mono text-xs sm:text-sm text-bone/50 pb-2">®26</span>
+      </div>
+    </div>
+
+    <!-- Editorial Metadata Strip (OUTFIT 3-column signature) -->
+    <div class="grid grid-cols-1 md:grid-cols-12 gap-4 py-5 hairline-b text-[11px] font-mono uppercase tracking-wider text-bone/60 reveal">
+      <div class="md:col-span-3 flex items-center gap-2">
+        <span class="w-2 h-2 rounded-full bg-amberBrand animate-pulse"></span>
+        <span>EDICIÓN DIGITAL • 83 PÁGINAS</span>
+      </div>
+      <div class="md:col-span-6 text-bone/80 normal-case font-sans text-xs sm:text-sm leading-relaxed">
+        Creado por <strong class="text-bone">+INNOVACIONES</strong>. Un manual de ejecución sin relleno diseñado para vencer la parálisis de decisión, romper el estancamiento y dar el primer paso hoy mismo.
+      </div>
+      <div class="md:col-span-3 md:text-right flex md:flex-col justify-between md:items-end gap-1">
+        <span class="text-amberBrand">PACK COMPLETO + 4 BONOS</span>
+        <span>DESCARGA INMEDIATA • GLOBAL</span>
+      </div>
+    </div>
+
+    <!-- Main Hero Split: Copy & CTA + 3D Book Mockup -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center pt-10 sm:pt-14">
+      <!-- Left Copy -->
+      <div class="lg:col-span-7 space-y-6 reveal">
+        <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-charcoal hairline-all text-[11px] font-mono uppercase tracking-widest text-amberBrand">
+          <span>SAL DEL ETERNO "PRONTO EMPEZARÉ"</span>
+        </div>
+
+        <h2 class="font-display text-3xl sm:text-5xl lg:text-[3.5rem] font-bold leading-[1.06] tracking-tight text-bone">
+          Has leído libros, planeado mil veces… <span class="text-bone/45">pero sigues en el mismo lugar.</span>
+        </h2>
+
+        <p class="text-base sm:text-lg text-bone/75 leading-relaxed max-w-2xl">
+          El problema no es falta de información ni de motivación. Es la <strong class="text-bone">parálisis por análisis</strong> y el costo silencioso de seguir postergando. Cierra la brecha entre lo que ya sabes y lo que realmente haces con un sistema práctico de ejecución.
+        </p>
+
+        <!-- Primary Action Row -->
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 pt-2">
+          <button onclick="addPackAndOpenBag()" class="group inline-flex items-center justify-center gap-3 px-7 py-4 rounded-xl bg-amberBrand hover:bg-amberBright text-obsidian font-display font-bold text-base tracking-tight transition-all duration-300 shadow-[0_12px_35px_-8px_rgba(245,166,35,0.45)]">
+            <span>Obtener Pack Completo — <span class="price-display">$29 USD</span></span>
+            <svg class="w-5 h-5 transition-transform duration-300 group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+          </button>
+
+          <button onclick="openPreviewModal('guia')" class="inline-flex items-center justify-center gap-2 px-6 py-4 rounded-xl bg-charcoal hover:bg-graphite hairline-all text-bone font-medium text-sm transition-colors">
+            <svg class="w-4 h-4 text-amberBrand" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/></svg>
+            <span>Vista previa gratuita</span>
+          </button>
+        </div>
+
+        <p class="text-xs font-mono text-bone/50">
+          Pago único. Acceso inmediato a la Guía (9 capítulos) + 3 Bonos de Implementación + Acceso Vitalicio a MÁSREVOLUCIONARIOS.
+        </p>
+
+        <!-- Proof Mini-Strip -->
+        <div class="grid grid-cols-3 gap-4 pt-6 hairline-t max-w-xl">
+          <div>
+            <div class="font-display text-xl sm:text-2xl font-bold text-bone">+1.5M</div>
+            <div class="text-[11px] font-mono uppercase text-bone/50">Seguidores</div>
+          </div>
+          <div>
+            <div class="font-display text-xl sm:text-2xl font-bold text-amberBrand">+10M</div>
+            <div class="text-[11px] font-mono uppercase text-bone/50">Alcance mensual</div>
+          </div>
+          <div>
+            <div class="font-display text-xl sm:text-2xl font-bold text-bone">+1,000</div>
+            <div class="text-[11px] font-mono uppercase text-bone/50">Clientes (+15 países)</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right 3D Editorial Book Showcase -->
+      <div class="lg:col-span-5 flex justify-center items-center py-6 reveal">
+        <div class="relative w-full max-w-[360px] flex justify-center items-center">
+          <!-- Ambient Amber Glow -->
+          <div class="absolute -inset-6 rounded-full bg-amberBrand/15 blur-3xl pointer-events-none"></div>
+
+          <div class="book-scene cursor-pointer" onclick="openPreviewModal('guia')" title="Haz clic para ver la vista previa">
+            <div class="book-3d relative w-[265px] sm:w-[300px] h-[395px] sm:h-[440px] rounded-r-xl rounded-l-sm bg-[#121212] border border-white/15 flex flex-col justify-between p-6 overflow-hidden">
+              <div class="book-spine"></div>
+              <div class="book-pages"></div>
+
+              <!-- Top Amber Ribbon -->
+              <div class="absolute top-0 left-0 right-0 bg-amberBrand text-obsidian text-[10px] font-mono font-bold uppercase tracking-widest py-1.5 text-center">
+                VENCE LA PARÁLISIS DE DECISIÓN
+              </div>
+
+              <!-- Title -->
+              <div class="pt-7 text-center">
+                <h3 class="font-display font-bold text-3xl sm:text-4xl leading-[0.95] tracking-tight text-bone uppercase">
+                  ¿CUÁNTO MÁS<br/>VAS A ESPERAR?
+                </h3>
+                <p class="mt-2 text-[10px] font-mono uppercase tracking-widest text-amberBrand">
+                  SAL DEL ETERNO "PRONTO EMPEZARÉ"
+                </p>
+              </div>
+
+              <!-- Custom Hand-Drawn Style Hourglass SVG -->
+              <div class="flex justify-center my-2">
+                <svg class="w-28 h-36 sm:w-32 sm:h-40 text-amberBrand drop-shadow-[0_0_18px_rgba(245,166,35,0.3)]" viewBox="0 0 120 160" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                  <!-- Top & Bottom Caps -->
+                  <ellipse cx="60" cy="14" rx="44" ry="8" />
+                  <ellipse cx="60" cy="146" rx="44" ry="8" />
+                  <!-- Pillars -->
+                  <line x1="22" y1="18" x2="22" y2="142" />
+                  <line x1="98" y1="18" x2="98" y2="142" />
+                  <!-- Glass Bulbs -->
+                  <path d="M32 20 C32 58, 54 68, 57 80 C54 92, 32 102, 32 140" />
+                  <path d="M88 20 C88 58, 66 68, 63 80 C66 92, 88 102, 88 140" />
+                  <!-- Sand Top -->
+                  <path d="M40 48 Q60 54 80 48 C76 62 64 70 60 76 C56 70 44 62 40 48 Z" fill="rgba(245,166,35,0.22)" />
+                  <!-- Falling Sand Stream -->
+                  <line x1="60" y1="78" x2="60" y2="122" stroke-dasharray="3 3" />
+                  <!-- Sand Bottom Pile -->
+                  <path d="M36 138 Q60 112 84 138 Z" fill="rgba(245,166,35,0.32)" />
+                </svg>
+              </div>
+
+              <!-- Bottom Tagline -->
+              <div class="text-center space-y-2">
+                <p class="text-[9px] font-mono uppercase tracking-wider text-bone/75 leading-snug">
+                  Rompe el estancamiento y aprende a dar el primer paso sin volver a postergar
+                </p>
+                <div class="text-[10px] font-display font-bold tracking-widest text-amberBrand">
+                  +INNOVACIONES
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Floating Tag -->
+          <div class="absolute -bottom-3 -right-2 sm:right-2 bg-bone text-obsidian px-3.5 py-2 rounded-lg shadow-xl text-xs font-mono font-bold">
+            PACK 5 EN 1 • <span class="price-display">$29 USD</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       EDITORIAL TICKER (MARQUEE)
+  ========================================================== -->
+  <div class="hairline-t hairline-b bg-charcoal/70 py-3.5 overflow-hidden select-none">
+    <div class="animate-marquee flex items-center gap-10 font-mono text-xs uppercase tracking-[0.2em] text-bone/65">
+      <span>• EL MERCADO RECOMPENSA A QUIEN EJECUTA</span>
+      <span class="text-amberBrand">★ ACCESO INMEDIATO</span>
+      <span>• 9 CAPÍTULOS DE ACCIÓN</span>
+      <span class="text-amberBrand">★ BONO VITALICIO MÁSREVOLUCIONARIOS</span>
+      <span>• PLANTILLA DE DECISIONES RÁPIDAS</span>
+      <span class="text-amberBrand">★ 20 ESTRATEGIAS PARA DESBLOQUEAR TU POTENCIAL</span>
+      <span>• EL MERCADO RECOMPENSA A QUIEN EJECUTA</span>
+      <span class="text-amberBrand">★ ACCESO INMEDIATO</span>
+      <span>• 9 CAPÍTULOS DE ACCIÓN</span>
+      <span class="text-amberBrand">★ BONO VITALICIO MÁSREVOLUCIONARIOS</span>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       ASYMMETRIC E-COMMERCE EDITORIAL GRID (OUTFIT SIGNATURE)
+       "LO QUE RECIBES EN TU PACK DE IMPLEMENTACIÓN"
+  ========================================================== -->
+  <section id="coleccion" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-10 max-w-[1440px] mx-auto">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-8 hairline-b reveal">
+      <div>
+        <span class="font-mono text-xs uppercase tracking-widest text-amberBrand">01 / COLECCIÓN DE EJECUCIÓN</span>
+        <h2 class="font-display text-3xl sm:text-5xl font-bold tracking-tight mt-2 text-bone">
+          Todo lo que desbloqueas hoy
+        </h2>
+      </div>
+      <p class="text-sm text-bone/65 max-w-md">
+        No compras un simple PDF. Adquieres un ecosistema completo de 5 piezas digitales diseñadas para llevarte de la indecisión a la acción inmediata. Haz clic en cualquier pieza para ver su contenido.
+      </p>
+    </div>
+
+    <!-- Row 1: 4 Editorial Cards (OUTFIT Top Row Inspiration) -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mt-8">
+      <!-- CARD 1: Guía Principal -->
+      <article onclick="openPreviewModal('guia')" class="store-card group cursor-pointer bg-charcoal hairline-all rounded-2xl overflow-hidden flex flex-col reveal">
+        <div class="relative aspect-[4/5] bg-gradient-to-b from-[#1a1a1a] to-[#0b0b0b] p-6 flex items-center justify-center overflow-hidden">
+          <span class="absolute top-3.5 left-3.5 px-2.5 py-1 rounded-md bg-amberBrand text-obsidian font-mono text-[10px] font-bold uppercase">PRINCIPAL</span>
+          <span class="absolute top-3.5 right-3.5 px-2.5 py-1 rounded-md bg-obsidian/80 text-bone/80 font-mono text-[10px] uppercase opacity-0 group-hover:opacity-100 transition-opacity">Vista previa +</span>
+          <!-- Editorial Visual -->
+          <div class="card-visual w-36 h-48 rounded-lg bg-[#141414] border border-amberBrand/40 p-4 flex flex-col justify-between shadow-2xl">
+            <div class="text-[8px] font-mono text-amberBrand uppercase tracking-wider">+INNOVACIONES</div>
+            <div class="text-center">
+              <div class="font-display font-bold text-sm leading-tight uppercase text-bone">¿CUÁNTO MÁS VAS A ESPERAR?</div>
+              <svg class="w-10 h-14 mx-auto mt-2 text-amberBrand" viewBox="0 0 120 160" fill="none" stroke="currentColor" stroke-width="4"><ellipse cx="60" cy="14" rx="40" ry="8"/><ellipse cx="60" cy="146" rx="40" ry="8"/><path d="M32 20 C32 60, 56 70, 58 80 C56 90, 32 100, 32 140"/><path d="M88 20 C88 60, 64 70, 62 80 C64 90, 88 100, 88 140"/></svg>
+            </div>
+            <div class="text-[7px] font-mono text-bone/50 text-center uppercase">83 Páginas • 9 Capítulos</div>
+          </div>
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between gap-3">
+          <div>
+            <div class="flex items-start justify-between gap-2">
+              <h3 class="font-display font-bold text-base text-bone group-hover:text-amberBrand transition-colors">Guía Digital: ¿Cuánto más vas a esperar?</h3>
+              <span class="font-mono text-xs text-amberBrand shrink-0 price-display">$29</span>
+            </div>
+            <p class="text-xs text-bone/60 mt-1.5 leading-relaxed">Manual de 9 capítulos para hackear tu cerebro, eliminar el ruido mental y actuar sin depender de la motivación.</p>
+          </div>
+          <div class="flex items-center justify-between pt-3 hairline-t text-[10px] font-mono uppercase text-bone/50">
+            <span class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-amberBrand"></span>MANUAL PDF</span>
+            <span class="text-bone/80 group-hover:text-amberBrand">Ver interior →</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- CARD 2: Bono Propósito -->
+      <article onclick="openPreviewModal('proposito')" class="store-card group cursor-pointer bg-charcoal hairline-all rounded-2xl overflow-hidden flex flex-col reveal">
+        <div class="relative aspect-[4/5] bg-gradient-to-b from-[#232323] to-[#111111] p-6 flex items-center justify-center overflow-hidden">
+          <span class="absolute top-3.5 left-3.5 px-2.5 py-1 rounded-md bg-bone text-obsidian font-mono text-[10px] font-bold uppercase">BONO 01</span>
+          <span class="absolute top-3.5 right-3.5 px-2.5 py-1 rounded-md bg-obsidian/80 text-bone/80 font-mono text-[10px] uppercase opacity-0 group-hover:opacity-100 transition-opacity">Vista previa +</span>
+          <!-- Cliff & Horizon Editorial Cover -->
+          <div class="card-visual w-36 h-48 rounded-lg bg-[#2a2a2a] border border-white/15 p-3.5 flex flex-col justify-between shadow-2xl relative overflow-hidden">
+            <div class="absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-amberBrand/40 to-transparent"></div>
+            <div class="text-[7px] font-mono text-amberBrand uppercase tracking-wider z-10">MANUAL DE ACCIÓN</div>
+            <div class="z-10 text-center my-auto">
+              <svg class="w-12 h-12 mx-auto text-bone/90 mb-1.5" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2"><circle cx="32" cy="18" r="5"/><path d="M16 14 L26 26 L38 26 L48 14"/><path d="M32 26 L32 46"/><path d="M12 52 Q32 42 52 52" stroke="#F5A623"/></svg>
+              <div class="font-display font-bold text-xs leading-tight uppercase text-bone">Deja de buscar tu propósito</div>
+            </div>
+            <div class="text-[7px] font-mono text-bone/80 text-center uppercase z-10">Y empieza a vivirlo</div>
+          </div>
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between gap-3">
+          <div>
+            <div class="flex items-start justify-between gap-2">
+              <h3 class="font-display font-bold text-base text-bone group-hover:text-amberBrand transition-colors">Deja de buscar tu propósito y empieza a vivirlo</h3>
+              <span class="font-mono text-xs text-emerald-400 shrink-0">GRATIS</span>
+            </div>
+            <p class="text-xs text-bone/60 mt-1.5 leading-relaxed">Rompe con la confusión y el perfeccionismo. Pasa de la reflexión infinita a un camino práctico en 30 días.</p>
+          </div>
+          <div class="flex items-center justify-between pt-3 hairline-t text-[10px] font-mono uppercase text-bone/50">
+            <span class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-bone"></span>BONO EXCLUSIVO</span>
+            <span class="text-bone/80 group-hover:text-amberBrand">Ver interior →</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- CARD 3: Plantilla Decisiones -->
+      <article onclick="openPreviewModal('plantilla')" class="store-card group cursor-pointer bg-charcoal hairline-all rounded-2xl overflow-hidden flex flex-col reveal">
+        <div class="relative aspect-[4/5] bg-gradient-to-b from-[#2b210e] to-[#111111] p-6 flex items-center justify-center overflow-hidden">
+          <span class="absolute top-3.5 left-3.5 px-2.5 py-1 rounded-md bg-bone text-obsidian font-mono text-[10px] font-bold uppercase">BONO 02</span>
+          <span class="absolute top-3.5 right-3.5 px-2.5 py-1 rounded-md bg-obsidian/80 text-bone/80 font-mono text-[10px] uppercase opacity-0 group-hover:opacity-100 transition-opacity">Vista previa +</span>
+          <!-- Amber Target Template Cover -->
+          <div class="card-visual w-36 h-48 rounded-lg bg-amberBrand p-3.5 flex flex-col justify-between shadow-2xl text-obsidian">
+            <div class="text-[7px] font-mono font-bold uppercase tracking-wider text-obsidian/70">+INNOVACIÓN</div>
+            <div class="font-display font-extrabold text-xs leading-tight uppercase text-obsidian">PLANTILLA DE DECISIONES RÁPIDAS</div>
+            <svg class="w-14 h-14 mx-auto text-obsidian" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3"><circle cx="32" cy="34" r="20" fill="#F3F1EC"/><circle cx="32" cy="34" r="11" fill="#F5A623"/><path d="M48 14 L34 32" stroke-width="3.5"/><path d="M44 12 L52 12 L52 20" stroke-width="3"/></svg>
+            <div class="text-[7px] font-mono font-bold text-center uppercase">Sistema de 6 Pasos</div>
+          </div>
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between gap-3">
+          <div>
+            <div class="flex items-start justify-between gap-2">
+              <h3 class="font-display font-bold text-base text-bone group-hover:text-amberBrand transition-colors">Plantilla de Decisiones Rápidas y Efectivas</h3>
+              <span class="font-mono text-xs text-emerald-400 shrink-0">GRATIS</span>
+            </div>
+            <p class="text-xs text-bone/60 mt-1.5 leading-relaxed">Sistema de 6 pasos con preguntas filtro, descarte inteligente y simulación para decidir sin estrés ni parálisis.</p>
+          </div>
+          <div class="flex items-center justify-between pt-3 hairline-t text-[10px] font-mono uppercase text-bone/50">
+            <span class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-amberBrand"></span>PLANTILLA PRÁCTICA</span>
+            <span class="text-bone/80 group-hover:text-amberBrand">Ver interior →</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- CARD 4: 20 Estrategias Simples -->
+      <article onclick="openPreviewModal('estrategias')" class="store-card group cursor-pointer bg-charcoal hairline-all rounded-2xl overflow-hidden flex flex-col reveal">
+        <div class="relative aspect-[4/5] bg-gradient-to-b from-[#23201b] to-[#111111] p-6 flex items-center justify-center overflow-hidden">
+          <span class="absolute top-3.5 left-3.5 px-2.5 py-1 rounded-md bg-bone text-obsidian font-mono text-[10px] font-bold uppercase">BONO 03</span>
+          <span class="absolute top-3.5 right-3.5 px-2.5 py-1 rounded-md bg-obsidian/80 text-bone/80 font-mono text-[10px] uppercase opacity-0 group-hover:opacity-100 transition-opacity">Vista previa +</span>
+          <!-- Classical Editorial Book Cover -->
+          <div class="card-visual w-36 h-48 rounded-lg bg-[#EAE4D7] border-2 border-[#C8B99B] p-3.5 flex flex-col justify-between shadow-2xl text-[#1A1815]">
+            <div class="text-[7px] font-mono font-bold uppercase tracking-wider text-[#6B5B45]">+INNOVACIÓN</div>
+            <div class="border border-[#1A1815]/30 p-2 text-center my-auto">
+              <div class="font-display font-bold text-[11px] leading-tight uppercase">20 ESTRATEGIAS SIMPLES</div>
+              <div class="text-[7px] mt-1 leading-tight text-[#4A4236]">Desbloquea tu potencial sin leer decenas de libros</div>
+            </div>
+            <div class="text-[7px] font-mono text-center uppercase text-[#6B5B45]">23 Páginas • Guía Visual</div>
+          </div>
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between gap-3">
+          <div>
+            <div class="flex items-start justify-between gap-2">
+              <h3 class="font-display font-bold text-base text-bone group-hover:text-amberBrand transition-colors">20 Estrategias Simples para Desbloquear tu Potencial</h3>
+              <span class="font-mono text-xs text-emerald-400 shrink-0">GRATIS</span>
+            </div>
+            <p class="text-xs text-bone/60 mt-1.5 leading-relaxed">20 principios accionables sobre límites, diálogo interno, foco y autoconciencia sin tener que leer decenas de libros.</p>
+          </div>
+          <div class="flex items-center justify-between pt-3 hairline-t text-[10px] font-mono uppercase text-bone/50">
+            <span class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-sand"></span>GUÍA COMPLEMENTARIA</span>
+            <span class="text-bone/80 group-hover:text-amberBrand">Ver interior →</span>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- Row 2: Featured Asymmetric Hero Card for BONO VIP: MÁSREVOLUCIONARIOS (OUTFIT Large Feature Block) -->
+    <div id="bono-mr" class="mt-6 grid grid-cols-1 lg:grid-cols-12 gap-5 reveal">
+      <!-- Left Editorial Highlight -->
+      <div class="lg:col-span-5 bg-charcoal hairline-all rounded-2xl p-6 sm:p-8 flex flex-col justify-between">
+        <div>
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amberBrand/15 border border-amberBrand/40 text-amberBrand font-mono text-[11px] uppercase tracking-wider">
+            <span>★ BONO VIP INCLUIDO • ACCESO VITALICIO</span>
+          </div>
+          <h3 class="font-display text-2xl sm:text-4xl font-bold tracking-tight text-bone mt-5 uppercase">
+            MÁSREVOLUCIONARIOS
+          </h3>
+          <p class="text-sm sm:text-base text-bone/70 mt-3 leading-relaxed">
+            No es un boletín común. Es nuestra publicación privada de ensayos profundos sobre autonomía, dinero real, toma de decisiones y ruptura con la dependencia laboral. Al llevar tu pack hoy, obtienes <strong class="text-bone">acceso vitalicio sin mensualidades</strong>.
+          </p>
+
+          <!-- Real MR Articles List -->
+          <div class="mt-6 space-y-3">
+            <div class="text-[11px] font-mono uppercase tracking-widest text-amberBrand mb-2">Ensayos incluidos en el archivo:</div>
+            <div class="p-3 rounded-xl bg-obsidian/70 hairline-all hover:border-amberBrand/40 transition-colors">
+              <div class="flex items-center justify-between text-[10px] font-mono text-bone/45 mb-1">
+                <span>ENSAYO DESTACADO</span><span>DIC 04</span>
+              </div>
+              <div class="text-sm font-semibold text-bone">Cuántas semanas de tu vida vas a seguir regalándole al dueño</div>
+              <p class="text-xs text-bone/55 mt-1">Cómo las mentes más rentables cortan la dependencia y construyen algo a su nombre.</p>
+            </div>
+
+            <div class="p-3 rounded-xl bg-obsidian/70 hairline-all hover:border-amberBrand/40 transition-colors">
+              <div class="flex items-center justify-between text-[10px] font-mono text-bone/45 mb-1">
+                <span>RIQUEZA & TIEMPO</span><span>NOV 26</span>
+              </div>
+              <div class="text-sm font-semibold text-bone">Por qué trabajar más horas ya no mueve tus ingresos (y los 3 niveles para construir riqueza real)</div>
+            </div>
+
+            <div class="p-3 rounded-xl bg-obsidian/70 hairline-all hover:border-amberBrand/40 transition-colors">
+              <div class="flex items-center justify-between text-[10px] font-mono text-bone/45 mb-1">
+                <span>DECISIONES</span><span>OCT 19 • SEP 28</span>
+              </div>
+              <div class="text-sm font-semibold text-bone">Cómo dejar de perder oportunidades sin que nadie te haya dicho que no + Cómo desperdiciar años sin darte cuenta</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="pt-6 mt-6 hairline-t flex items-center justify-between">
+          <span class="font-mono text-xs text-emerald-400 font-semibold">VALOR REAL $49 USD → INCLUIDO GRATIS</span>
+          <button onclick="openPreviewModal('mr')" class="text-xs font-mono uppercase text-amberBrand hover:underline">Ver los 6 ensayos →</button>
+        </div>
+      </div>
+
+      <!-- Right Dark Monochrome Laptop Showcase (Matching user's MR screenshot) -->
+      <div onclick="openPreviewModal('mr')" class="lg:col-span-7 store-card cursor-pointer bg-gradient-to-br from-[#161616] via-[#0b0b0b] to-[#050505] hairline-all rounded-2xl p-6 sm:p-10 flex flex-col justify-between relative overflow-hidden">
+        <div class="flex items-center justify-between text-[11px] font-mono uppercase text-bone/50 z-10">
+          <span>PUBLICACIÓN PRIVADA • +INNOVACIONES</span>
+          <span class="text-amberBrand">ACCESO VITALICIO</span>
+        </div>
+
+        <!-- Sleek CSS Laptop Mockup -->
+        <div class="card-visual my-8 mx-auto w-full max-w-[540px] z-10">
+          <div class="rounded-t-2xl border-[6px] border-[#262626] bg-[#0a0a0a] overflow-hidden shadow-[0_30px_70px_rgba(0,0,0,0.9)]">
+            <!-- Screen Header -->
+            <div class="bg-[#0e0e0e] px-5 py-3 hairline-b flex items-center justify-between">
+              <span class="font-display font-bold text-xs tracking-[0.22em] text-bone">MÁSREVOLUCIONARIOS</span>
+              <div class="flex gap-3 text-[9px] font-mono text-bone/50">
+                <span class="text-bone border-b border-amberBrand pb-0.5">Inicio</span>
+                <span>Archivo</span>
+                <span>Acerca de</span>
+              </div>
+            </div>
+            <!-- Screen Hero Article -->
+            <div class="p-5 bg-gradient-to-r from-[#242424] to-[#121212] grid grid-cols-12 gap-4 items-center">
+              <div class="col-span-8 space-y-2">
+                <div class="text-[9px] font-mono uppercase text-amberBrand">NUEVO ENSAYO • NOV 26</div>
+                <div class="font-display font-bold text-sm sm:text-base leading-snug text-bone">
+                  Por qué trabajar más horas ya no mueve tus ingresos (y los 3 niveles para construir riqueza real)
+                </div>
+                <div class="inline-flex items-center gap-1.5 text-[9px] font-mono text-bone/80 pt-1">
+                  <span class="w-4 h-4 rounded-full bg-bone text-obsidian inline-flex items-center justify-center font-bold">→</span>
+                  <span>LEER EL ENSAYO</span>
+                </div>
+              </div>
+              <div class="col-span-4 flex justify-center">
+                <div class="w-20 h-20 rounded-xl bg-bone/10 border border-white/15 flex items-center justify-center">
+                  <svg class="w-10 h-10 text-bone/80" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                </div>
+              </div>
+            </div>
+            <!-- Screen Sub-articles -->
+            <div class="p-4 grid grid-cols-2 gap-3 bg-[#080808] text-[10px]">
+              <div class="p-2.5 rounded-lg bg-[#121212] border border-white/5">
+                <div class="font-semibold text-bone/90 line-clamp-1">Cómo dejar de perder oportunidades...</div>
+                <div class="text-bone/45 mt-0.5">OCT 19 • Lectura 5 min</div>
+              </div>
+              <div class="p-2.5 rounded-lg bg-[#121212] border border-white/5">
+                <div class="font-semibold text-bone/90 line-clamp-1">Cómo dejar de arruinar tu día por problemas...</div>
+                <div class="text-bone/45 mt-0.5">AGO 18 • Lectura 4 min</div>
+              </div>
+            </div>
+          </div>
+          <!-- Laptop Base -->
+          <div class="h-3.5 mx-[-4%] bg-gradient-to-b from-[#333333] to-[#1a1a1a] rounded-b-xl border-t border-white/15 relative">
+            <div class="w-16 h-1 bg-[#0a0a0a] rounded-b-full mx-auto"></div>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-between gap-2 text-xs font-mono text-bone/60 z-10">
+          <span>+6 ENSAYOS COMPLETOS + FUTURAS EDICIONES</span>
+          <span class="text-bone">Clic para explorar el archivo →</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       THE HIDDEN COST OF WAITING (PAYHIP COPY) + INTERACTIVE CALCULATOR
+  ========================================================== -->
+  <section id="costo" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-10 max-w-[1440px] mx-auto hairline-t">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12">
+      <!-- Left Editorial Essay -->
+      <div class="lg:col-span-6 space-y-6 reveal">
+        <span class="font-mono text-xs uppercase tracking-widest text-amberBrand">02 / LA VERDAD INCÓMODA</span>
+        <h2 class="font-display text-3xl sm:text-5xl font-bold tracking-tight leading-[1.08]">
+          Cada decisión que evitas genera un costo acumulativo.
+        </h2>
+        <p class="text-bone/75 leading-relaxed">
+          No aparece en tu estado de cuenta bancario, pero sí en tu vida. Cuando retrasas lanzar ese proyecto, cambiar de rumbo o tener esa conversación, <strong class="text-bone">no estás manteniéndote en el mismo punto: estás perdiendo terreno.</strong>
+        </p>
+        <p class="text-bone/70 leading-relaxed">
+          El mercado recompensa a quien ejecuta, no a quien analiza indefinidamente. Mientras tú te preparas un poco más, alguien con menos preparación pero más decisión ocupa el espacio.
+        </p>
+
+        <!-- 4 Impact Pillars -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4">
+          <div class="p-5 rounded-2xl bg-charcoal hairline-all">
+            <div class="font-mono text-xs text-amberBrand mb-2">01 / DINERO & AUTORIDAD</div>
+            <p class="text-xs sm:text-sm text-bone/75 leading-relaxed">No es solo lo que dejas de ganar: es la experiencia, conexiones y autoridad que no estás acumulando.</p>
+          </div>
+          <div class="p-5 rounded-2xl bg-charcoal hairline-all">
+            <div class="font-mono text-xs text-amberBrand mb-2">02 / RELACIONES</div>
+            <p class="text-xs sm:text-sm text-bone/75 leading-relaxed">Las conversaciones que evitas no desaparecen, se transforman en distancia y ambigüedad sostenida.</p>
+          </div>
+          <div class="p-5 rounded-2xl bg-charcoal hairline-all">
+            <div class="font-mono text-xs text-amberBrand mb-2">03 / SALUD EMOCIONAL</div>
+            <p class="text-xs sm:text-sm text-bone/75 leading-relaxed">Cada promesa rota contigo mismo erosiona tu autoconfianza hasta sentirte por debajo de tu capacidad real.</p>
+          </div>
+          <div class="p-5 rounded-2xl bg-charcoal hairline-all">
+            <div class="font-mono text-xs text-amberBrand mb-2">04 / ENERGÍA FÍSICA</div>
+            <p class="text-xs sm:text-sm text-bone/75 leading-relaxed">Tu cuerpo no distingue entre una amenaza real y una decisión pendiente: se traduce en fatiga y tensión mental.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Interactive Calculator ("Matemática de la Postergación" — Propiedad Digital Inspired) -->
+      <div class="lg:col-span-6 reveal">
+        <div class="bg-charcoal hairline-all rounded-3xl p-6 sm:p-9 h-full flex flex-col justify-between relative overflow-hidden">
+          <div class="absolute top-0 right-0 w-48 h-48 bg-amberBrand/10 blur-3xl pointer-events-none"></div>
+
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="font-mono text-xs uppercase tracking-widest text-amberBrand">MATEMÁTICA REAL</span>
+              <span class="px-2.5 py-1 rounded-full bg-obsidian hairline-all text-[10px] font-mono text-bone/60">SIMULADOR INTERACTIVO</span>
+            </div>
+            <h3 class="font-display text-2xl sm:text-3xl font-bold text-bone">
+              Calcula el costo silencioso de tu espera
+            </h3>
+            <p class="text-xs sm:text-sm text-bone/65 mt-2">
+              Ajusta los valores para ver cuántas horas de tu vida se consumen en la trampa de leer, pensar y planear sin ejecutar (Capítulo 8).
+            </p>
+
+            <!-- Sliders -->
+            <div class="space-y-6 mt-8">
+              <div>
+                <div class="flex justify-between text-xs font-mono mb-2.5">
+                  <span class="text-bone/75 uppercase">Meses postergando tu decisión clave</span>
+                  <span id="calc-months-val" class="text-amberBrand font-bold text-sm">6 meses</span>
+                </div>
+                <input id="calc-months" type="range" min="1" max="36" value="6" oninput="updateCostCalculator()" />
+              </div>
+
+              <div>
+                <div class="flex justify-between text-xs font-mono mb-2.5">
+                  <span class="text-bone/75 uppercase">Horas/semana en análisis o consumo pasivo</span>
+                  <span id="calc-hours-val" class="text-amberBrand font-bold text-sm">8 hrs/sem</span>
+                </div>
+                <input id="calc-hours" type="range" min="2" max="25" value="8" oninput="updateCostCalculator()" />
+              </div>
+            </div>
+
+            <!-- Live Outputs -->
+            <div class="grid grid-cols-2 gap-4 mt-8">
+              <div class="p-4 sm:p-5 rounded-2xl bg-obsidian hairline-all">
+                <div class="text-[11px] font-mono uppercase text-bone/50">Horas en parálisis</div>
+                <div id="calc-total-hours" class="font-display text-2xl sm:text-4xl font-bold text-bone mt-1">208 hrs</div>
+                <div class="text-[11px] text-bone/45 mt-1">Consumo sin ejecución</div>
+              </div>
+              <div class="p-4 sm:p-5 rounded-2xl bg-obsidian hairline-all border-amberBrand/30">
+                <div class="text-[11px] font-mono uppercase text-amberBrand">Con Regla 80/20 (Cap. 8)</div>
+                <div id="calc-exec-hours" class="font-display text-2xl sm:text-4xl font-bold text-amberBrand mt-1">166 hrs</div>
+                <div class="text-[11px] text-bone/55 mt-1">Recuperables en acción real</div>
+              </div>
+            </div>
+
+            <div class="mt-5 p-4 rounded-xl bg-amberBrand/10 border border-amberBrand/25 text-xs sm:text-sm text-bone/85 leading-relaxed">
+              <strong class="text-amberBrand">Equivalente a:</strong> <span id="calc-days-text">26 jornadas laborales completas</span> que pudieron convertirse en un proyecto lanzado, un hábito consolidado o una decisión resuelta.
+            </div>
+          </div>
+
+          <div class="mt-7 pt-5 hairline-t flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <span class="text-xs text-bone/60">La verdadera pregunta: ¿cuánto más vas a pagar por esperar?</span>
+            <button onclick="addPackAndOpenBag()" class="px-5 py-3 rounded-xl bg-bone hover:bg-amberBrand text-obsidian font-display font-bold text-xs uppercase tracking-wider transition-colors shrink-0">
+              Romper el ciclo hoy →
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       COMPARISON BLOCK (PROPIEDAD DIGITAL ARCHITECTURE)
+  ========================================================== -->
+  <section class="py-14 sm:py-20 px-4 sm:px-6 lg:px-10 max-w-[1440px] mx-auto">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 reveal">
+      <!-- Traditional Path -->
+      <div class="p-7 sm:p-10 rounded-3xl bg-charcoal/60 hairline-all">
+        <div class="font-mono text-xs uppercase tracking-widest text-bone/45 mb-3">EL CAMINO TRADICIONAL</div>
+        <h3 class="font-display text-2xl sm:text-3xl font-bold text-bone/75 mb-5">
+          Preparación infinita y motivación volátil
+        </h3>
+        <ul class="space-y-3.5 text-sm text-bone/60">
+          <li class="flex items-start gap-3">
+            <span class="text-red-400 font-mono mt-0.5">✕</span>
+            <span>Consumes otro libro, otro podcast y otro curso para sentir una falsa ilusión de progreso.</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="text-red-400 font-mono mt-0.5">✕</span>
+            <span>Esperas a "sentirte listo" o tener el 100% de certeza antes de dar el primer paso.</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="text-red-400 font-mono mt-0.5">✕</span>
+            <span>Dependes de tu estado de ánimo: arrancas con euforia el lunes y abandonas el jueves.</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="text-red-400 font-mono mt-0.5">✕</span>
+            <span>El ruido mental y el perfeccionismo disfrazado de prudencia drenan tu energía cada semana.</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Action System Path -->
+      <div class="p-7 sm:p-10 rounded-3xl bg-gradient-to-br from-[#1c160a] via-charcoal to-charcoal border border-amberBrand/45">
+        <div class="font-mono text-xs uppercase tracking-widest text-amberBrand mb-3">EL SISTEMA DE ¿CUÁNTO MÁS VAS A ESPERAR?</div>
+        <h3 class="font-display text-2xl sm:text-3xl font-bold text-bone mb-5">
+          Acción inevitable sin fricción mental
+        </h3>
+        <ul class="space-y-3.5 text-sm text-bone/85">
+          <li class="flex items-start gap-3">
+            <span class="text-amberBrand font-mono mt-0.5">✓</span>
+            <span>Cortas la duda en segundos usando protocolos de neurociencia aplicada (Regla 5s / 3s / 10s).</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="text-amberBrand font-mono mt-0.5">✓</span>
+            <span>Aplicas la Plantilla de 6 Pasos para filtrar opciones y decidir rápido en cualquier área de tu vida.</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="text-amberBrand font-mono mt-0.5">✓</span>
+            <span>Diseñas tu entorno, rituales y microacciones para avanzar incluso en los días sin ganas.</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="text-amberBrand font-mono mt-0.5">✓</span>
+            <span>Reprogramas tu identidad para convertirte en alguien que decide y ejecuta por reflejo.</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       INTERACTIVE 9-CHAPTER CURRICULUM ACCORDION
+  ========================================================== -->
+  <section id="capitulos" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-10 max-w-[1440px] mx-auto hairline-t">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+      <div class="lg:col-span-4 lg:sticky lg:top-24 self-start space-y-4 reveal">
+        <span class="font-mono text-xs uppercase tracking-widest text-amberBrand">03 / EL SISTEMA CENTRAL</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold tracking-tight text-bone">
+          9 Capítulos Prácticos. Cero relleno teórico.
+        </h2>
+        <p class="text-sm text-bone/65 leading-relaxed">
+          Cada capítulo desmonta un mecanismo concreto de la procrastinación e incluye ejercicios directos para aplicar en las primeras 24 horas.
+        </p>
+        <div class="pt-2">
+          <button onclick="addPackAndOpenBag()" class="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-amberBrand hover:text-amberBright transition-colors">
+            <span>Desbloquear los 9 capítulos + 4 bonos</span>
+            <span>→</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="lg:col-span-8 divide-y divide-white/10 hairline-t hairline-b reveal" id="chapters-list">
+        <!-- Populated dynamically via JS for crispness and clean interaction -->
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       FOUNDER LETTER & AUTHORITY (BRUNO ESCO / +INNOVACIONES)
+  ========================================================== -->
+  <section class="py-16 sm:py-24 px-4 sm:px-6 lg:px-10 max-w-[1440px] mx-auto hairline-t bg-grain">
+    <!-- Metrics Bar (Propiedad Digital Inspired) -->
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-14 reveal">
+      <div class="p-6 rounded-2xl bg-charcoal hairline-all">
+        <div class="font-display text-3xl sm:text-4xl font-bold text-bone">+1,000</div>
+        <div class="text-xs font-mono uppercase text-bone/55 mt-1">Clientes acompañados</div>
+      </div>
+      <div class="p-6 rounded-2xl bg-charcoal hairline-all">
+        <div class="font-display text-3xl sm:text-4xl font-bold text-amberBrand">+15</div>
+        <div class="text-xs font-mono uppercase text-bone/55 mt-1">Países comprando</div>
+      </div>
+      <div class="p-6 rounded-2xl bg-charcoal hairline-all">
+        <div class="font-display text-3xl sm:text-4xl font-bold text-bone">7 años</div>
+        <div class="text-xs font-mono uppercase text-bone/55 mt-1">Trayectoria operativa</div>
+      </div>
+      <div class="p-6 rounded-2xl bg-charcoal hairline-all">
+        <div class="font-display text-3xl sm:text-4xl font-bold text-amberBrand">+10M</div>
+        <div class="text-xs font-mono uppercase text-bone/55 mt-1">Alcance mensual</div>
+      </div>
+    </div>
+
+    <!-- Founder Editorial Note -->
+    <div class="max-w-4xl mx-auto bg-charcoal hairline-all rounded-3xl p-7 sm:p-12 reveal">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 hairline-b">
+        <div class="flex items-center gap-4">
+          <div class="w-14 h-14 rounded-2xl bg-amberBrand text-obsidian font-display font-bold text-xl flex items-center justify-center shrink-0">
+            BE
+          </div>
+          <div>
+            <div class="font-display font-bold text-lg text-bone">Bruno Esco</div>
+            <div class="text-xs font-mono uppercase text-amberBrand">Fundador de +INNOVACIONES (@masinnovaciones)</div>
+          </div>
+        </div>
+        <span class="font-mono text-[11px] uppercase text-bone/45">NOTA DEL AUTOR</span>
+      </div>
+
+      <div class="space-y-4 mt-6 text-sm sm:text-base text-bone/75 leading-relaxed">
+        <p>
+          ¡Hola! Después de construir una comunidad de más de <strong class="text-bone">1,500,000 seguidores</strong> enfocada en desarrollo personal y negocios, y de que más de <strong class="text-bone">10,000,000 de personas</strong> consuman nuestro contenido cada mes, descubrimos un patrón imposible de ignorar.
+        </p>
+        <p>
+          Casi nadie que se queda estancado carece de talento o de información. De hecho, la mayoría tiene <em>demasiada</em> información. El verdadero bloqueo está en la fricción mental entre saber qué hacer y ejecutarlo sin sabotearse.
+        </p>
+        <p>
+          Por eso creamos <strong class="text-bone">¿Cuánto más vas a esperar?</strong> y lo combinamos con herramientas de implementación inmediata y acceso vitalicio a <strong class="text-amberBrand">MÁSREVOLUCIONARIOS</strong>. No para motivarte diez minutos, sino para que el tiempo que va a pasar de todas formas trabaje a tu favor desde hoy.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       HIGH-CONVERSION OFFER CARD (PROPIEDAD DIGITAL + OUTFIT)
+  ========================================================== -->
+  <section id="oferta" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-10 max-w-[1440px] mx-auto hairline-t">
+    <div class="max-w-4xl mx-auto rounded-3xl bg-gradient-to-b from-[#17140d] via-charcoal to-charcoal border border-amberBrand/50 p-7 sm:p-12 shadow-[0_30px_90px_-30px_rgba(245,166,35,0.22)] reveal">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-8 hairline-b">
+        <div>
+          <span class="inline-block px-3 py-1 rounded-full bg-amberBrand text-obsidian font-mono text-[11px] font-bold uppercase tracking-wider mb-3">
+            ACCESO INMEDIATO • PAGO ÚNICO
+          </span>
+          <h2 class="font-display text-3xl sm:text-5xl font-bold tracking-tight text-bone">
+            Pack Completo de Ejecución
+          </h2>
+          <p class="text-sm text-bone/65 mt-2">
+            Descarga instantánea en PDF + acceso vitalicio a MÁSREVOLUCIONARIOS.
+          </p>
+        </div>
+
+        <div class="md:text-right">
+          <div class="text-xs font-mono text-bone/45 line-through price-original">Valor real: $127 USD</div>
+          <div class="font-display text-4xl sm:text-5xl font-bold text-amberBrand mt-0.5 price-display">$29 USD</div>
+          <div class="text-[11px] font-mono text-bone/55 uppercase mt-1">Sin suscripciones • Tuyo para siempre</div>
+        </div>
+      </div>
+
+      <!-- Value Stack Checklist -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 py-8 hairline-b text-sm">
+        <div class="flex items-start gap-3">
+          <span class="w-5 h-5 rounded-full bg-amberBrand/20 text-amberBrand flex items-center justify-center text-xs shrink-0 mt-0.5">✓</span>
+          <div>
+            <strong class="text-bone">Guía Digital: ¿Cuánto más vas a esperar?</strong>
+            <p class="text-xs text-bone/55 mt-0.5">83 páginas, 9 capítulos prácticos y ejercicios de neurociencia aplicada.</p>
+          </div>
+        </div>
+
+        <div class="flex items-start gap-3">
+          <span class="w-5 h-5 rounded-full bg-amberBrand/20 text-amberBrand flex items-center justify-center text-xs shrink-0 mt-0.5">✓</span>
+          <div>
+            <strong class="text-bone">Bono 01: Deja de buscar tu propósito y empieza a vivirlo</strong>
+            <p class="text-xs text-bone/55 mt-0.5">Manual de acción para pasar de la duda a la claridad en 30 días.</p>
+          </div>
+        </div>
+
+        <div class="flex items-start gap-3">
+          <span class="w-5 h-5 rounded-full bg-amberBrand/20 text-amberBrand flex items-center justify-center text-xs shrink-0 mt-0.5">✓</span>
+          <div>
+            <strong class="text-bone">Bono 02: Plantilla de Decisiones Rápidas y Efectivas</strong>
+            <p class="text-xs text-bone/55 mt-0.5">Sistema de 6 pasos para filtrar opciones y decidir sin estrés.</p>
+          </div>
+        </div>
+
+        <div class="flex items-start gap-3">
+          <span class="w-5 h-5 rounded-full bg-amberBrand/20 text-amberBrand flex items-center justify-center text-xs shrink-0 mt-0.5">✓</span>
+          <div>
+            <strong class="text-bone">Bono 03: 20 Estrategias Simples para tu Potencial</strong>
+            <p class="text-xs text-bone/55 mt-0.5">20 herramientas condensadas sin tener que leer decenas de libros.</p>
+          </div>
+        </div>
+
+        <div class="md:col-span-2 flex items-start gap-3 p-4 rounded-2xl bg-obsidian/80 border border-amberBrand/35 mt-1">
+          <span class="w-6 h-6 rounded-full bg-amberBrand text-obsidian font-bold flex items-center justify-center text-xs shrink-0 mt-0.5">★</span>
+          <div>
+            <strong class="text-amberBrand">BONO VIP: MÁSREVOLUCIONARIOS (Acceso Vitalicio)</strong>
+            <p class="text-xs text-bone/70 mt-0.5">Acceso permanente a todos los ensayos privados sobre riqueza real, autonomía, criterio y ejecución sin pagar mensualidad.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Final CTA -->
+      <div class="pt-8 flex flex-col items-center gap-4">
+        <button onclick="addPackAndOpenBag()" class="w-full py-4 sm:py-5 px-8 rounded-2xl bg-amberBrand hover:bg-amberBright text-obsidian font-display font-bold text-base sm:text-lg tracking-tight transition-all duration-300 shadow-[0_14px_40px_-10px_rgba(245,166,35,0.55)] flex items-center justify-center gap-3">
+          <span>Entrar ahora y descargar todo por <span class="price-display">$29 USD</span></span>
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+        </button>
+
+        <div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-[11px] font-mono text-bone/50">
+          <span>🔒 PAGO 100% SEGURO</span>
+          <span>⚡ ENTREGA AUTOMÁTICA GLOBAL</span>
+          <span>💬 SOPORTE WHATSAPP +52 444 554 4111</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       BRUTALIST EDITORIAL FOOTER (OUTFIT SIGNATURE)
+  ========================================================== -->
+  <footer class="pt-14 pb-10 px-4 sm:px-6 lg:px-10 max-w-[1440px] mx-auto hairline-t">
+    <!-- Giant Statement + ©26 -->
+    <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-12 hairline-b reveal">
+      <div class="font-display text-4xl sm:text-6xl lg:text-7xl font-bold leading-[0.98] tracking-tight">
+        <div class="text-bone">Hecho para ejecutarse.</div>
+        <div class="text-bone/35">O para postergarse. Tú decides.</div>
+      </div>
+      <div class="footer-mega-26 text-bone select-none flex items-center">
+        <span class="text-amberBrand">®</span>26
+      </div>
+    </div>
+
+    <!-- Bottom Legal & Contact -->
+    <div class="grid grid-cols-1 md:grid-cols-12 gap-8 pt-8 text-xs text-bone/55">
+      <div class="md:col-span-5 space-y-2">
+        <div class="font-display font-bold text-sm text-bone uppercase">+INNOVACIONES (@masinnovaciones)</div>
+        <p class="leading-relaxed">
+          Una iniciativa educativa de MASINNOVACIONES MEDIA. Contacto directo y soporte por WhatsApp:
+          <a href="https://wa.me/524445544111" target="_blank" rel="noopener noreferrer" class="text-amberBrand hover:underline font-mono">+52 444 554 4111</a>
+        </p>
+      </div>
+
+      <div class="md:col-span-7 space-y-2">
+        <p class="text-[11px] leading-relaxed text-bone/45">
+          <strong>Aviso Legal y Deslinde de Responsabilidad:</strong> Este material digital tiene fines exclusivamente educativos e informativos sobre toma de decisiones, gestión del enfoque y ejecución personal. Los resultados dependen del criterio, constancia y aplicación individual de cada persona. Este sitio no forma parte de Facebook ni Meta Platforms, Inc., ni está respaldado por ellas.
+        </p>
+        <div class="flex flex-wrap items-center gap-4 pt-2 font-mono text-[10px] uppercase text-bone/40">
+          <span>© 2026 MASINNOVACIONES. TODOS LOS DERECHOS RESERVADOS.</span>
+          <a href="#inicio" class="hover:text-bone">Volver arriba ↑</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       QUICK VIEW / PREVIEW MODAL
+  ========================================================== -->
+  <div id="preview-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-obsidian/85 backdrop-blur-md">
+    <div class="bg-charcoal hairline-all rounded-3xl max-w-2xl w-full max-h-[88vh] overflow-y-auto p-6 sm:p-8 relative shadow-2xl">
+      <button onclick="closePreviewModal()" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-obsidian hairline-all text-bone/70 hover:text-amberBrand flex items-center justify-center font-mono text-sm">✕</button>
+      <div id="preview-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       SLIDE-OVER E-COMMERCE BAG / CHECKOUT DRAWER (OUTFIT STYLE)
+  ========================================================== -->
+  <div id="bag-overlay" onclick="closeBag()" class="fixed inset-0 z-50 bg-obsidian/75 backdrop-blur-sm hidden transition-opacity"></div>
+  <aside id="bag-drawer" class="drawer-panel fixed top-0 right-0 bottom-0 z-50 w-full max-w-md bg-charcoal border-l border-white/15 flex flex-col justify-between p-6 overflow-y-auto">
+    <div>
+      <!-- Drawer Header -->
+      <div class="flex items-center justify-between pb-5 hairline-b">
+        <div>
+          <h3 class="font-display font-bold text-xl text-bone">Tu Bolsa de Ejecución</h3>
+          <p class="text-[11px] font-mono uppercase text-amberBrand">Entrega digital inmediata</p>
+        </div>
+        <button onclick="closeBag()" class="w-9 h-9 rounded-full bg-obsidian hairline-all text-bone/70 hover:text-bone flex items-center justify-center font-mono">✕</button>
+      </div>
+
+      <!-- Bag Item -->
+      <div class="py-5 hairline-b space-y-4">
+        <div class="flex gap-4">
+          <div class="w-16 h-20 rounded-lg bg-[#121212] border border-amberBrand/50 flex flex-col items-center justify-center shrink-0 text-center p-1">
+            <span class="font-display font-bold text-[9px] leading-tight text-bone uppercase">¿CUÁNTO MÁS?</span>
+            <span class="text-[8px] font-mono text-amberBrand mt-1">PACK 5x1</span>
+          </div>
+          <div class="flex-1">
+            <div class="flex justify-between gap-2">
+              <h4 class="font-display font-bold text-sm text-bone">Pack ¿Cuánto más vas a esperar?</h4>
+              <span class="font-mono text-sm font-bold text-amberBrand price-display">$29 USD</span>
+            </div>
+            <p class="text-xs text-bone/55 mt-1">Guía 83 págs + 3 Bonos PDF + Acceso Vitalicio MÁSREVOLUCIONARIOS</p>
+            <div class="mt-2 inline-flex items-center gap-1.5 text-[10px] font-mono text-emerald-400">
+              <span>✓ 4 BONOS ACTIVADOS ($0 EXTRA)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Checkout Form inside Drawer -->
+      <form id="checkout-form" onsubmit="handleCheckout(event)" class="py-5 space-y-4">
+        <div>
+          <label for="buyer-name" class="block text-[11px] font-mono uppercase text-bone/60 mb-1.5">Tu nombre completo</label>
+          <input id="buyer-name" type="text" required placeholder="Ej. Carlos Mendoza" class="w-full px-4 py-3 rounded-xl bg-obsidian hairline-all text-sm text-bone placeholder:text-bone/30 focus:outline-none focus:border-amberBrand" />
+        </div>
+        <div>
+          <label for="buyer-email" class="block text-[11px] font-mono uppercase text-bone/60 mb-1.5">Correo para entrega inmediata</label>
+          <input id="buyer-email" type="email" required placeholder="tu@correo.com" class="w-full px-4 py-3 rounded-xl bg-obsidian hairline-all text-sm text-bone placeholder:text-bone/30 focus:outline-none focus:border-amberBrand" />
+        </div>
+
+        <div class="p-3.5 rounded-xl bg-obsidian/70 hairline-all space-y-1.5 text-xs">
+          <div class="flex justify-between text-bone/60">
+            <span>Subtotal (5 productos digitales)</span>
+            <span class="line-through price-original">$127 USD</span>
+          </div>
+          <div class="flex justify-between text-emerald-400 font-mono">
+            <span>Bonos + Acceso Vitalicio MR</span>
+            <span>GRATIS</span>
+          </div>
+          <div class="flex justify-between font-display font-bold text-base text-bone pt-2 hairline-t">
+            <span>Total pago único</span>
+            <span class="text-amberBrand price-display">$29 USD</span>
+          </div>
+        </div>
+
+        <button type="submit" class="w-full py-4 rounded-xl bg-amberBrand hover:bg-amberBright text-obsidian font-display font-bold text-sm uppercase tracking-wider transition-colors shadow-lg">
+          Completar compra ahora →
+        </button>
+      </form>
+    </div>
+
+    <div class="pt-4 hairline-t text-center space-y-2">
+      <p class="text-[11px] text-bone/50">¿Prefieres pagar por transferencia o tienes dudas?</p>
+      <a href="https://wa.me/524445544111?text=Hola%2C%20quiero%20el%20pack%20de%20%C2%BFCu%C3%A1nto%20m%C3%A1s%20vas%20a%20esperar%3F" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-xs font-mono text-amberBrand hover:underline">
+        <span>Hablar por WhatsApp (+52 444 554 4111)</span>
+      </a>
+    </div>
+  </aside>
+
+  <!-- =========================================================
+       CUSTOM TOAST NOTIFICATION (NO ALERT())
+  ========================================================== -->
+  <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-[60] hidden items-center gap-3 px-5 py-3.5 rounded-2xl bg-bone text-obsidian font-medium text-sm shadow-2xl border border-amberBrand">
+    <span class="w-2.5 h-2.5 rounded-full bg-amberBrand"></span>
+    <span id="toast-message">Mensaje</span>
+  </div>
+
+  <!-- =========================================================
+       JAVASCRIPT: INTERACTIVITY, PREVIEWS, CALCULATOR & CART
+  ========================================================== -->
+  <script>
+    // =========================================================
+    // 1. CONFIGURACIÓN DE PRECIOS (Fácil de editar)
+    // =========================================================
+    const PRICING = {
+      USD: { current: '$29 USD', original: '$127 USD' },
+      MXN: { current: '$559 MXN', original: '$2,490 MXN' },
+    };
+    let currentCurrency = 'USD';
+
+    // =========================================================
+    // 2. DATOS REALES DE LOS 9 CAPÍTULOS
+    // =========================================================
+    const CHAPTERS = [
+      {
+        num: '01',
+        title: 'El miedo no es real… pero decide por ti',
+        summary: 'Descubre cómo tu mente fabrica excusas perfectas para mantenerte paralizado y cómo derribar la procrastinación disfrazada de preparación.',
+        tools: ['Principio de la acción mínima', 'Reducción de opciones', 'Aceptación de incertidumbre'],
+      },
+      {
+        num: '02',
+        title: 'Hackea tu cerebro antes de que te sabotee',
+        summary: 'Técnicas de neurociencia aplicada para actuar antes de que la duda active el freno de autodefensa.',
+        tools: ['Regla de los 5 Segundos', 'Mindfulness estratégico', 'Ayuno informativo de 24h'],
+      },
+      {
+        num: '03',
+        title: 'Metas que destruyen tu motivación… y cómo convertirlas en imbatibles',
+        summary: 'Por qué pensar en grande sin estructura te paraliza y cómo fragmentar cualquier sueño en hitos inevitables.',
+        tools: ['Estrategia del Mínimo Viable', 'Técnica Divide y Vencerás', 'Microhábitos con efecto dominó'],
+      },
+      {
+        num: '04',
+        title: 'Muévete ahora o quédate atrapado para siempre',
+        summary: 'Ejercicios directos de alto impacto para cruzar la brecha entre saber qué hacer y ejecutarlo hoy.',
+        tools: ['Carta de Honestidad Brutal', 'Tarea de 5 minutos', 'Regla de los 10s y Reto de 48 Horas'],
+      },
+      {
+        num: '05',
+        title: 'El arte de avanzar incluso cuando no tienes ganas',
+        summary: 'Cómo construir progreso exponencial sin depender de la fuerza de voluntad ni del estado de ánimo.',
+        tools: ['Efecto Compuesto (1% diario)', 'Reto de la Acción Imperfecta', 'Regla de las 48 Horas'],
+      },
+      {
+        num: '06',
+        title: 'Tu peor enemigo no es el miedo… es el ruido mental',
+        summary: 'Cierra las pestañas abiertas de tu cerebro y filtra la saturación de información que te roba claridad.',
+        tools: ['Regla de los 3 Temas', 'Pausa de claridad', '10 minutos de silencio estratégico'],
+      },
+      {
+        num: '07',
+        title: 'Cómo convertirte en alguien que actúa sin dudar',
+        summary: 'La acción precede a la identidad. Reprograma tu autoconcepto para que ejecutar rápido sea tu estándar.',
+        tools: ['Compromiso público', 'Regla de los 3 Segundos', 'Prueba de identidad y Racha imparable'],
+      },
+      {
+        num: '08',
+        title: 'La trampa invisible: leer, pensar, planear… pero nunca hacer',
+        summary: 'Sal del laberinto de la procrastinación intelectual y cambia tu proporción de consumo vs. ejecución.',
+        tools: ['Regla 80/20 de Ejecución', 'Aprender en movimiento', 'Regla de las 24 Horas'],
+      },
+      {
+        num: '09',
+        title: 'No dependas de la motivación… haz que actuar sea inevitable',
+        summary: 'Diseña tu entorno físico y tus rituales diarios para que avanzar sea más fácil que quedarte quieto.',
+        tools: ['Arquitectura de entorno', 'Rituales disparadores', 'Anclaje a rutinas inevitables'],
+      },
+    ];
+
+    // =========================================================
+    // 3. CONTENIDO DE VISTAS PREVIAS (MODALES)
+    // =========================================================
+    const PREVIEWS = {
+      guia: {
+        tag: 'PRODUCTO PRINCIPAL • 83 PÁGINAS',
+        title: 'Guía Digital: ¿Cuánto más vas a esperar?',
+        desc: 'Un manual directo, sin frases vacías, enfocado en desmontar la parálisis por análisis y darte sistemas replicables desde el día uno.',
+        excerptTitle: 'Fragmento real de la Introducción (Pág. 7):',
+        excerpt: '“Has consumido incontables libros de desarrollo personal. Sabes, en teoría, lo que debes hacer. Y sin embargo, aquí estás: atrapado en el limbo de la planificación sin ejecución. Este manual no te promete que todo se alineará; te da claridad, acción y resultados tangibles.”',
+        bullets: [
+          '9 capítulos estructurados con ejercicios prácticos inmediatos.',
+          'Protocolos de 3, 5 y 10 segundos para bloquear el autosabotaje.',
+          'Sistema de diseño de entorno para avanzar sin depender de motivación.',
+        ],
+      },
+      proposito: {
+        tag: 'BONO EXCLUSIVO 01 • INCLUIDO GRATIS',
+        title: 'Deja de buscar tu propósito y empieza a vivirlo',
+        desc: 'El propósito no aparece como una señal mágica: se construye en movimiento. Este manual de acción elimina el perfeccionismo y te da un plan de 30 días.',
+        excerptTitle: 'Fragmento real del Manual:',
+        excerpt: '“La vida no le entrega respuestas a quienes las esperan sentados. Se las entrega a quienes tienen el valor de caminar sin tenerlas. No pienses en qué hacer con el resto de tu vida; piensa en qué hacer en los próximos 30 días.”',
+        bullets: [
+          'Filtro de metas genuinas vs. metas impuestas por otros.',
+          'Cómo transformar la duda en un experimento de 30 días.',
+          'Acciones mínimas para vencer los días sin inspiración.',
+        ],
+      },
+      plantilla: {
+        tag: 'BONO ESPECIAL 02 • INCLUIDO GRATIS',
+        title: 'Plantilla de Decisiones Rápidas y Efectivas',
+        desc: 'Sistema práctico en 6 pasos aplicables a negocios, proyectos, finanzas, hábitos y relaciones personales.',
+        excerptTitle: 'Los 6 Pasos de la Plantilla:',
+        excerpt: 'Paso 1: Define tu decisión en una frase clara • Paso 2: Prioriza impacto a 1 año • Paso 3: Filtra opciones (máx. 3) • Paso 4: Simula Opción A vs B a 6 meses • Paso 5: Fecha límite (24h / 7 días / 30 días) • Paso 6: Ejecuta un primer paso inmediato.',
+        bullets: [
+          'Preguntas clave para distinguir miedo real de falta de datos.',
+          'Método de descarte inteligente para eliminar sobrecarga mental.',
+          'Ejemplos reales para emprendimiento, carrera, salud y relaciones.',
+        ],
+      },
+      estrategias: {
+        tag: 'BONO COMPLEMENTARIO 03 • INCLUIDO GRATIS',
+        title: '20 Estrategias Simples para Desbloquear tu Potencial',
+        desc: '23 páginas visuales con 20 principios concretos y ejercicios extra para aplicar sin tener que leer decenas de libros.',
+        excerptTitle: 'Algunas de las 20 estrategias incluidas:',
+        excerpt: 'Estrategia 1: Cambia algo en tu vida • Estrategia 2: Identifica desencadenantes emocionales • Estrategia 3: Suelta el control • Estrategia 8: Derriba barreras internas • Estrategia 9: Crea límites saludables • Estrategia 19: Cuida tu diálogo interno.',
+        bullets: [
+          'Cada estrategia incluye una “Observación extra” accionable.',
+          'Plan flexible de priorización y autoevaluación semanal.',
+          'Diseñado para lectura rápida e implementación inmediata.',
+        ],
+      },
+      mr: {
+        tag: 'BONO VIP • ACCESO VITALICIO ($0 EXTRA)',
+        title: 'MÁSREVOLUCIONARIOS — Archivo Privado',
+        desc: 'Nuestra publicación exclusiva de ensayos profundos sobre independencia financiera, criterio estratégico y ruptura con el estancamiento.',
+        excerptTitle: '6 Ensayos completos desbloqueados al instante:',
+        excerpt: '1) Cuántas semanas de tu vida vas a seguir regalándole al dueño • 2) Por qué trabajar más horas ya no mueve tus ingresos (3 niveles de riqueza real) • 3) Cómo dejar de perder oportunidades sin que nadie te haya dicho que no • 4) Cómo desperdiciar años sin darte cuenta • 5) Quieres una vida diferente, pero sigues protegiendo la actual • 6) Cómo dejar de arruinar tu día por problemas de 10 segundos.',
+        bullets: [
+          'Acceso vitalicio incluido sin pagos mensuales recurrentes.',
+          'Lecturas directas de 4 a 7 minutos con ideas de alto apalancamiento.',
+          'Ideal para complementar tu mentalidad de ejecución semanalmente.',
+        ],
+      },
+    };
+
+    // =========================================================
+    // 4. RENDERIZAR ACORDEÓN DE 9 CAPÍTULOS
+    // =========================================================
+    function renderChapters() {
+      const container = document.getElementById('chapters-list');
+      if (!container) return;
+
+      container.innerHTML = CHAPTERS.map((ch, idx) => `
+        <div class="py-5">
+          <button onclick="toggleChapter(${idx})" class="w-full flex items-center justify-between gap-4 text-left group">
+            <div class="flex items-baseline gap-4 sm:gap-6">
+              <span class="font-mono text-xs sm:text-sm text-amberBrand font-semibold">${ch.num}</span>
+              <h3 class="font-display font-bold text-base sm:text-xl text-bone group-hover:text-amberBrand transition-colors">
+                ${ch.title}
+              </h3>
+            </div>
+            <span id="ch-icon-${idx}" class="font-mono text-xl text-bone/50 group-hover:text-amberBrand transition-transform duration-300 shrink-0">+</span>
+          </button>
+          <div id="ch-content-${idx}" class="accordion-content ${idx === 0 ? 'open' : ''}">
+            <div class="accordion-inner">
+              <div class="pt-4 pl-8 sm:pl-12 pr-2 space-y-3">
+                <p class="text-sm text-bone/70 leading-relaxed">${ch.summary}</p>
+                <div class="flex flex-wrap gap-2">
+                  ${ch.tools.map(t => `<span class="px-2.5 py-1 rounded-md bg-charcoal hairline-all text-[11px] font-mono text-amberBrand/90">${t}</span>`).join('')}
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      `).join('');
+
+      // Set first icon to minus
+      const firstIcon = document.getElementById('ch-icon-0');
+      if (firstIcon) firstIcon.textContent = '−';
+    }
+
+    function toggleChapter(index) {
+      const content = document.getElementById(`ch-content-${index}`);
+      const icon = document.getElementById(`ch-icon-${index}`);
+      if (!content || !icon) return;
+      const isOpen = content.classList.contains('open');
+      content.classList.toggle('open', !isOpen);
+      icon.textContent = isOpen ? '+' : '−';
+    }
+
+    // =========================================================
+    // 5. CAMBIO DE MONEDA (USD / MXN)
+    // =========================================================
+    function setCurrency(curr) {
+      currentCurrency = curr;
+      const btnUsd = document.getElementById('btn-usd');
+      const btnMxn = document.getElementById('btn-mxn');
+
+      if (curr === 'USD') {
+        btnUsd.className = 'px-2.5 py-1 rounded-full bg-amberBrand text-obsidian font-semibold transition-all';
+        btnMxn.className = 'px-2.5 py-1 rounded-full text-bone/70 hover:text-bone transition-all';
+      } else {
+        btnMxn.className = 'px-2.5 py-1 rounded-full bg-amberBrand text-obsidian font-semibold transition-all';
+        btnUsd.className = 'px-2.5 py-1 rounded-full text-bone/70 hover:text-bone transition-all';
+      }
+
+      document.querySelectorAll('.price-display').forEach(el => {
+        el.textContent = PRICING[curr].current;
+      });
+      document.querySelectorAll('.price-original').forEach(el => {
+        el.textContent = `Valor real: ${PRICING[curr].original}`;
+      });
+    }
+
+    // =========================================================
+    // 6. CALCULADORA INTERACTIVA DEL COSTO DE ESPERAR
+    // =========================================================
+    function updateCostCalculator() {
+      const months = parseInt(document.getElementById('calc-months').value, 10);
+      const hoursPerWeek = parseInt(document.getElementById('calc-hours').value, 10);
+
+      const totalHours = Math.round(months * 4.33 * hoursPerWeek);
+      const recoverableHours = Math.round(totalHours * 0.8);
+      const workDays = Math.max(1, Math.round(totalHours / 8));
+
+      document.getElementById('calc-months-val').textContent = `${months} ${months === 1 ? 'mes' : 'meses'}`;
+      document.getElementById('calc-hours-val').textContent = `${hoursPerWeek} hrs/sem`;
+      document.getElementById('calc-total-hours').textContent = `${totalHours.toLocaleString('es-MX')} hrs`;
+      document.getElementById('calc-exec-hours').textContent = `${recoverableHours.toLocaleString('es-MX')} hrs`;
+      document.getElementById('calc-days-text').textContent = `${workDays} jornadas laborales completas`;
+    }
+
+    // =========================================================
+    // 7. MODAL DE VISTA PREVIA
+    // =========================================================
+    function openPreviewModal(key) {
+      const item = PREVIEWS[key];
+      if (!item) return;
+
+      const body = document.getElementById('preview-modal-body');
+      body.innerHTML = `
+        <div class="space-y-5">
+          <span class="inline-block px-3 py-1 rounded-full bg-amberBrand/15 border border-amberBrand/40 text-amberBrand font-mono text-[11px] uppercase">${item.tag}</span>
+          <h3 class="font-display text-2xl sm:text-3xl font-bold text-bone pr-8">${item.title}</h3>
+          <p class="text-sm text-bone/75 leading-relaxed">${item.desc}</p>
+
+          <div class="p-5 rounded-2xl bg-obsidian hairline-all space-y-2">
+            <div class="font-mono text-[11px] uppercase text-amberBrand">${item.excerptTitle}</div>
+            <p class="text-sm text-bone/85 italic leading-relaxed">${item.excerpt}</p>
+          </div>
+
+          <ul class="space-y-2.5 text-sm text-bone/80">
+            ${item.bullets.map(b => `<li class="flex items-start gap-2.5"><span class="text-amberBrand font-mono">✓</span><span>${b}</span></li>`).join('')}
+          </ul>
+
+          <div class="pt-4 hairline-t flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3">
+            <span class="text-xs font-mono text-bone/55">Incluido en el Pack Completo (${PRICING[currentCurrency].current})</span>
+            <button onclick="closePreviewModal(); addPackAndOpenBag();" class="px-6 py-3.5 rounded-xl bg-amberBrand hover:bg-amberBright text-obsidian font-display font-bold text-sm transition-colors">
+              Añadir Pack a la Bolsa →
+            </button>
+          </div>
+        </div>
+      `;
+
+      const modal = document.getElementById('preview-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closePreviewModal() {
+      const modal = document.getElementById('preview-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    // =========================================================
+    // 8. BOLSA / DRAWER DE COMPRA & TOAST
+    // =========================================================
+    function openBag() {
+      document.getElementById('bag-overlay').classList.remove('hidden');
+      document.getElementById('bag-drawer').classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeBag() {
+      document.getElementById('bag-overlay').classList.add('hidden');
+      document.getElementById('bag-drawer').classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    function addPackAndOpenBag() {
+      openBag();
+      showToast('Pack Completo + 4 Bonos listo en tu bolsa.');
+    }
+
+    function handleCheckout(e) {
+      e.preventDefault();
+      const name = document.getElementById('buyer-name').value.trim();
+      const email = document.getElementById('buyer-email').value.trim();
+      closeBag();
+      showToast(`¡Listo, ${name}! Redirigiendo a pasarela segura para ${email}...`);
+      e.target.reset();
+    }
+
+    let toastTimeout;
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      const toastMsg = document.getElementById('toast-message');
+      toastMsg.textContent = msg;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 4000);
+    }
+
+    // =========================================================
+    // 9. SCROLL REVEAL OBSERVER (TRANSICIONES SUAVES)
+    // =========================================================
+    document.addEventListener('DOMContentLoaded', () => {
+      renderChapters();
+      updateCostCalculator();
+
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.1 }
+      );
+
+      document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+
+      // Close modal on backdrop click or Escape key
+      document.getElementById('preview-modal').addEventListener('click', (e) => {
+        if (e.target.id === 'preview-modal') closePreviewModal();
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          closePreviewModal();
+          closeBag();
+        }
+      });
+    });
+  </script>
+</body>
+</html>
